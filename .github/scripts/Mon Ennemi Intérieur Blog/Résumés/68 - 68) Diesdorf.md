@@ -23,6 +23,7 @@ A l’aube du cinquième jour, deux hordes d’hommes-bêtes apparurent à l’h
 Elvira prit le commandement des opérations. A la tête des troupes montées, elle donna la charge depuis les plaines nord avant de battre en retraite pour laisser les canons tonner sur leurs adversaires. La manœuvre fut parfaite et la victoire totale : la première horde venait d’être défaite et se débandait. Au sud, l’autre partie de nos assaillants installèrent le camp en vue d’une attaque qui fut finalement lieu le lendemain. Notre consigne était claire, nous devions leur laisser l’initiative.
 
 La bataille fut rude, les pertes nombreuses et les percées difficilement repoussées, mais tous les sacrifices consentis cette dernière semaine pour renforcer la défense portèrent leurs fruits. La bataille continua sur d’autres fronts le lendemain mais aucun assaut ne parvint à ébranler la ville. Après deux jours seulement, la horde battit en retraite.
+
 Diesdorf était sauve.
 
 **Suite prochainement...**
