@@ -20,7 +20,7 @@ Le *Carroburg* était un navire rapide et son équipage des soldats aguerris. Al
 
 Il se disait que nous mettrions six jours à atteindre Kemperbad, autant pour Nuln et enfin huit jours pour arriver à Averheim. C’était sans compter tous nos arrêts pour satisfaire les petits caprices de notre nobliotte…
 
-Ainsi, Elvira fit plusieurs escales pour sauver une sorcière présumée que deux paysans allaient noyer, enquêter sur des villages détruits aux limites du Reikland, et donner à des réfugiés de ces même villages dérivant sur un radeau géant une partie de ses économies.
+Ainsi, Elvira fit plusieurs escales pour sauver une sorcière présumée que deux paysans allaient noyer, enquêter sur des villages détruits aux limites du Reikland, et offrir à des réfugiés de ces même villages dérivant sur un radeau géant une partie de ses économies.
 
 Cette dernière rencontre la bouleversa. Elle nous avoua une fois les marins repartis à leurs occupations, presque en larmes : « *C’était mon père, c’était Egon qui guidait ces réfugiés. Et j’ai été obligée de le traiter comme un inconnu…* ».
 

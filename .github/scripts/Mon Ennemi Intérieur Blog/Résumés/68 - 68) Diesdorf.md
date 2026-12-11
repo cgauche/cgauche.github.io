@@ -26,4 +26,14 @@ La bataille fut rude, les pertes nombreuses et les percées difficilement repous
 
 Diesdorf était sauve.
 
+Nous n’attendîmes pas plus tard que le lendemain pour nous mettre en marche vers Wolfshügel. Parcourant la dense forêt qui s’étendait autour de la colline qui abritait le temple oublié d’Ulric, nous trouvâmes des aux prises avec deux hommes-bêtes. L’un des deux parvint à s’enfuir, non sans avoir abattu plusieurs fantassins sur son passage, et sans que Mark, lancé à sa poursuite, ne puisse le rattraper. Parce qu’ils nous reconnurent comme les sauveurs de Diesdorf, la petite compagnie que nous venions d’aider accepta de nous escorter pour la suite de notre trajet.
+
+Au pied d’une colline clairsemée, ce qui ressemblaient à certains de ces réfugiés que nous avions trop souvent croisés sur les routes et les flots ces derniers mois et plusieurs ermites reclus au plus loin de la civilisation avaient élu domicile dans les ruines d’un village, auquel il ne restait plus debout que quelques huttes délabrées parmi ce qu’avait pu laisser les affres du temps. Ces autochtones se montrèrent instinctivement craintifs à notre arrivée, nous décidâmes de les laisser tranquille et de nous rendre au sommet, où nous pensions trouver l’entrée en temple.
+
+Il s’avéra que ledit temple était à l’image d’un tertre, enfoui sous la colline, et que le tunnel qui permettait d’y accéder était enseveli sous des tonnes de roches. Nous passâmes le reste de la journée à tenter de déblayer les éboulis mais nous nous redîmes compte que cette besogne nous prendrait de nombreux jours. Le lendemain, Elvira décida rencontrer de bonne heure les habitants du site pour les enjoindre à nous aider. Elle avait beau les intimider en apparaissant sous son identité de commandante issue de l’aristocratie, n’était-elle pas la mieux placée pour briser la glace en tant que prêtresse de Rhya ? Elle leur montra son collier rituel, celui là même que son père lui avait donné quand elle l’avait secouru sur son radeau de fortune. A sa grande surprise, ce fut son père qui fendit la foule des réfugiés pour l’accueillir à bras ouverts !
+
+Ils ne purent profiter longtemps de leurs émouvantes retrouvailles qu’un cavalier apparu à l’orée de la forêt. Affolé, épuisé, il annonça qu’une horde d’hommes-bêtes était en chemin pour Wolfshügel, bien décidé à massacrer tous ceux qu’ils trouveraient. L’histoire se répétait… Une fois encore, il nous fallait mettre en place la défense.
+
+Elvira comme à son habitude remotiva les habitants et organisa le bataillon qui nous avait accompagné, tandis que Yuridika se lança dans la production d’arc pour armer les civils et que Phineas les entraina à tirer.
+
 **Suite prochainement...**

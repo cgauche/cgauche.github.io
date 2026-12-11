@@ -12,4 +12,4 @@ Ces quelques chapitres de nos aventures sont comme un hommage à mon groupe de j
 [Découvrir les personnages](https://monennemiinterieur.blogspot.com/2023/)
 [En savoir plus sur l’univers](https://monennemiinterieur.blogspot.com/2018/)
 
-*05/12/2026 : Fin de [l’épisode 68](https://monennemiinterieur.blogspot.com/search/label/68), le siège de Diesdorf.*
+*11/12/2026 : Suite de [l’épisode 68](https://monennemiinterieur.blogspot.com/search/label/68), direction le temple d’Ulric.*
