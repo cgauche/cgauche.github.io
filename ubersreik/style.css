@@ -1436,3 +1436,116 @@ dialog.wide:has(.press) {
   #vuesMobile .vm-nav button:nth-child(3) { font-size: 14px; white-space: nowrap; width: 24% }
 }
 .vm-top select:focus-visible { outline-offset: -2px }
+
+/* Fiche de promenade. Les déplacements et la vue restent actifs. */
+#area {
+  text-align: left;
+  text-shadow: inherit;
+  padding: 0;
+  gap: .55em;
+  max-width: 39vw;
+  line-height: 1.12;
+}
+#area::after {
+  content: 'L';
+  color: var(--gold);
+  font: 13px Cinzel, serif;
+  border: 1px solid #d6b27099;
+  background: #140f0bd1;
+  border-radius: 4px;
+  padding: .18em .42em;
+}
+#fiche {
+  position: absolute;
+  top: 100px;
+  left: 28px;
+  width: min(335px, 42vw);
+  background: linear-gradient(110deg,#211912f5,#140f0bed);
+  border-left: 2px solid var(--gold);
+  padding: 17px 20px;
+  pointer-events: auto;
+  box-shadow: 0 7px 25px #0005;
+  max-height: 56vh;
+  overflow: auto;
+}
+#lieuDistance {color: var(--gold); font: 12px Cinzel,serif; padding-right: 33px}
+#lieuTitre {display:block; font: 19px Cinzel,serif; margin: .45em 14px .3em 0}
+#lieuTexte {margin: .25em 0 .7em; font-size: 18px; line-height: 1.25}
+#fermerLieu {position:absolute; top:0; right:0; width:42px; height:42px}
+#lieuCarte {color:var(--gold); font-size:16px; padding: 4px 0}
+#reprendre {
+  position:absolute;
+  bottom:22px;
+  left:25px;
+  padding:8px 12px;
+  background:#130f0be6;
+  font-size:17px;
+  border:1px solid var(--line);
+}
+body.visee #replies button.choisi {border-color:var(--gold); background:#563c23}
+body.play:has(#reprendre:not([hidden])) #keys,
+body.speaking :is(#fiche,#reprendre),
+body.aerial :is(#fiche,#reprendre) {display:none!important}
+@media (pointer:coarse) {
+  #area::after {content:'ⓘ';border:none;background:none;padding:0;font:17px Georgia}
+  #area {min-height:36px}
+  #interact kbd,#lieuCarte kbd,#replies kbd,#reprendre {display:none}
+  #interact {min-height:46px;max-width:min(78vw,420px);line-height:1.15}
+  #stick {left:max(19px,env(safe-area-inset-left));bottom:max(18px,env(safe-area-inset-bottom))}
+}
+@media (max-width:850px), (max-aspect-ratio:1/1) {
+  #area {max-width:calc(100vw - 213px);font-size:clamp(13px,3.8vw,17px)}
+  #fiche {left:14px;top:104px;width:min(330px,90vw);max-height:calc(100dvh - 260px);padding:13px 15px}
+  #fiche:not([hidden]) ~ #interact {display:none}
+}
+@media (max-height:520px) {
+  #fiche {top:80px;left:15px;max-height:calc(100dvh - 95px);width:min(360px,68vw);z-index:3}
+  #hud:has(#fiche:not([hidden])) #direction {display:none}
+  #hud:has(#fiche:not([hidden])) #fiche {max-height:calc(100dvh - 219px);width:min(380px,52vw)}
+  #fiche #lieuTitre {font-size:17px}
+  #fiche #lieuTexte {font-size:16px;margin-bottom:4px}
+  #hud:has(#words:not([hidden])) #interact {max-width:52vw}
+}
+/* Le bouton de départ reste visible pendant la recherche même avec un
+   clavier virtuel. Les renseignements longs défilent séparément. */
+@media (max-height:600px) and (orientation:landscape) {
+  dialog.wide:has(.atlas) {max-height:96dvh;padding:0 12px 10px}
+  dialog:has(.atlas) .heading {margin:0 0 7px;padding:4px 0}
+  dialog:has(.atlas) h2 {font-size:20px;margin:0}
+  .atlas {display:grid;grid-template-columns: minmax(0,1fr) clamp(264px,40vw,380px);height:calc(96dvh - 65px);gap:10px}
+  .atlas .chart {min-height:0}
+  .atlas .side {max-height:100%;min-height:0;gap:5px}
+  .side input[type="search"] {padding:6px 9px;min-height:36px;font-size:16px}
+  .atlas .list {min-height:36px;flex:0 1 24%}
+  .atlas .info {min-height:0;overflow:auto;flex:1 1 120px;padding-top:4px;display:flex;flex-direction:column}
+  .atlas .info > * {flex-shrink:0}
+  .atlas .info .label {display:none}
+  .atlas .info h3 {order:-2;margin:0 0 4px;font-size:17px}
+  #content .atlas .info > .main {order:-1;padding:6px 10px;min-height:36px;font-size:16px}
+  .atlas .info p {order:1;font-size:16px;margin:6px 0}
+  .atlas .info > .secondary {padding:6px;margin-top:5px;font-size:16px}
+}
+.atlas > .chart {order:-1}
+
+@media (max-aspect-ratio:1/1){
+  #area {max-height:44px;overflow:hidden}
+  #fiche {top:116px}
+}
+
+/* L’heure suit le nom du lieu, y compris si celui-ci occupe deux lignes. */
+#positionVisite {position:absolute;top:25px;left:28px;display:grid;justify-items:start;gap:6px}
+#positionVisite :is(#area,#clock){position:static}
+#positionVisite #area {min-width:0;white-space:normal}
+@media (max-width:850px), (max-aspect-ratio:1/1) {
+  #positionVisite {top:13px;left:14px;gap:3px}
+  #positionVisite #area {max-width:min(48vw,calc(100vw - 201px))}
+  #positionVisite #clock {font-size:clamp(11px,3.3vw,14px)}
+}
+@media (max-width:500px){
+  #positionVisite #area{font-size:13px}
+  #direction{top:103px}
+  #hud:has(#fiche:not([hidden])) #direction{display:none}
+}
+@media (min-width:851px) {
+  #fiche {top:114px}
+}

@@ -8,7 +8,7 @@
     />
     <title>Ubersreik • Reikland, 2512 CI</title>
     <link rel="icon" href="assets/crest.png" />
-    <link rel="stylesheet" href="style.css?v=05492e00ea22" />
+    <link rel="stylesheet" href="style.css?v=8cbf255f2732" />
   </head>
   <body>
     <svg
@@ -89,9 +89,19 @@
       </section>
     </main>
     <div id="hud" hidden>
-      <div id="area"></div>
-      <div id="direction"></div>
+      <div id="positionVisite">
+      <button id="area" type="button" aria-controls="fiche" aria-expanded="false" title="Lieu à proximité (L)"></button>
       <div id="clock"></div>
+      </div>
+      <aside id="fiche" hidden aria-labelledby="lieuTitre">
+        <button id="fermerLieu" aria-label="Fermer la fiche"><svg><use href="#cross" /></svg></button>
+        <div id="lieuDistance"></div>
+        <strong id="lieuTitre"></strong>
+        <p id="lieuTexte"></p>
+        <button id="lieuCarte">Situer sur la carte <kbd>M</kbd></button>
+      </aside>
+      <button id="reprendre" hidden>Reprendre la souris <kbd>R</kbd></button>
+      <div id="direction"></div>
       <div class="icons">
         <button
           data-action="view"
@@ -253,6 +263,6 @@
       <div>Ubersreik</div>
       <progress></progress>
     </div>
-    <script type="module" src="promenade-T4GW4JAD.js"></script>
+    <script type="module" src="promenade-6BK7TB5O.js"></script>
   </body>
 </html>
