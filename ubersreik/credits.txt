@@ -1,0 +1,23 @@
+Ubersreik — promenade en 2512 CI
+Adaptation personnelle d’après les ouvrages fournis, en particulier le Guide d’Ubersreik et les Aides de Jeu de la boîte d’initiation de Warhammer Fantasy Roleplay, quatrième édition. Univers, carte et armoiries © Games Workshop Limited 2019. Cartographie originale d’Andy Law. Édition originale de Cubicle 7, édition française de Khaos Project.
+Les volumes, l’aménagement, les répliques et les illustrations générées pour cette visite sont des interprétations. La carte, les armoiries et douze enseignes sont tirées des documents fournis.
+
+Moteur Three.js r180, licence MIT dans three-LICENSE.txt.
+Cinzel et EB Garamond, licences SIL OFL dans cinzel-LICENSE.txt et eb-garamond-LICENSE.txt.
+Textures Poly Haven sous CC0, https://polyhaven.com
+castle_brick_01, old_stone_wall_02, medieval_wood, roof_slates_02, rough_plaster_03, sparse_grass, wooden_gate, cobblestone_floor_05, rough_wood, weathered_brown_planks, plaster_stone_wall_01, rustic_stone_wall_02, medieval_red_brick, brown_mud_leaves_01.
+
+La statue de Magnus a été sculptée pour la visite d’après la scène de marché du Guide, p. 33. Le revers de la statue, les charpentes, les conduits de fumée et le détail des façades sont interprétés.
+
+Les habitants utilisent 27 modèles articulés. La forme des joues, du menton et du nez, la carnation et les proportions du corps varient pour cette adaptation. Les modèles de base sont fournis sous licence CC0 par Mint. La liste des modèles et les liens figurent dans modeles.txt. Les costumes, les visages et les gestes restent interprétés. Les 31 passants nommés sont des personnages inventés pour la visite. Les proportions de Roche Noire et le détail des toitures sont interprétés d’après la vue d’ouverture du Guide et sa page 19. Les captures du guide des visiteurs proviennent du rendu en temps réel.
+
+Spittlefeld, quartier des Docks. L’élévation et la coupe affichées dans la visite proviennent du scénario Massacre à Spittlefeld, Aventures à Ubersreik, pages 82 et 88 du PDF fourni. L’emplacement dans une ruelle sous Roche Noire est une hypothèse.
+
+Ambiances sonores de la visite
+Marché de Provence, Jacques Lahitte, marché du cours Lafayette à Toulon. https://commons.wikimedia.org/wiki/File:Marche-de-provence.ogg
+Licence CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ — extrait filtré et normalisé, fondu de boucle, transcodage MP3.
+Park ambiences, Thimras (oiseaux, rivière), CC0. https://opengameart.org/content/park-ambiences
+Rain (loopable), Ylmir, CC0. https://opengameart.org/content/rain-loopable
+Extraits montés et adaptés pour les déplacements en temps réel. Les bruits de pas, les cloches et les bruits d’atelier sont synthétisés. Les échanges et la course de la dernière fournée ont été écrits pour cette promenade.
+
+Le théâtre reprend le programme de la page 71 d’Aventures à Ubersreik II. Les deux airs instrumentaux sont des compositions pour cette promenade, synthétisées en temps réel. Les heures de fin et la mise en scène sont interprétées. L’Annexe de Verena et la chambre de Vielfrass suivent respectivement le Guide p. 33 et Aventures à Ubersreik p. 55–56. Les transitions entre étages et les échanges sont imaginés.

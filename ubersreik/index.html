@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>Ubersreik • Reikland, 2512 CI</title>
+    <link rel="icon" href="assets/crest.png" />
+    <link rel="preload" href="assets/ubersreik.png" as="image" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <svg
+      style="position: absolute; width: 0; height: 0"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <defs>
+        <symbol id="map" viewBox="0 0 24 24">
+          <path d="M2 5l7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17m6-14v17" />
+        </symbol>
+        <symbol id="book" viewBox="0 0 24 24">
+          <path
+            d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15M5 8l4 .7m-4 3 4 .7m6-3.7 4-.7m-4 4.4 4-.7"
+          />
+        </symbol>
+        <symbol id="compass" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9" />
+          <path d="m18 6-4 8-8 4 4-8zM10 10l4 4M12 0v5m0 14v5M0 12h5m14 0h5" />
+        </symbol>
+        <symbol id="ear" viewBox="0 0 24 24">
+          <path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14" />
+        </symbol>
+        <symbol id="mute" viewBox="0 0 24 24">
+          <path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m-6 0 6-6" />
+        </symbol>
+        <symbol id="full" viewBox="0 0 24 24">
+          <path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6" />
+        </symbol>
+        <symbol id="gear" viewBox="0 0 24 24">
+          <path
+            d="m10 2 4 0 .7 2.5 2 .9 2.4-1.1 2.3 3.4-1.8 2 .3 2.4 2.1 1.6-1.3 4-2.7-.1-1.8 1.4-.2 2.6-4.1.6-1.1-2.4-2.2-.8-2.4 1.3-2.8-3.1 1.5-2.3-.6-2.2-2.3-1.3.8-4 2.7-.2 1.7-1.8-.1-2.2z"
+          />
+          <circle cx="12" cy="12" r="3.6" />
+        </symbol>
+        <symbol id="cross" viewBox="0 0 24 24">
+          <path d="M5 5l14 14m0-14L5 19" />
+        </symbol>
+        <symbol id="menu" viewBox="0 0 24 24">
+          <path d="M3 6h18M3 12h18M3 18h18" />
+        </symbol>
+        <symbol id="sun" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="5" />
+          <path
+            d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"
+          />
+        </symbol>
+        <symbol id="pin" viewBox="0 0 24 24">
+          <path d="M12 22S4.5 14 4.5 9a7.5 7.5 0 1 1 15 0c0 5-7.5 13-7.5 13z" />
+          <circle cx="12" cy="9" r="2.5" />
+        </symbol>
+      </defs>
+    </svg>
+    <main id="title">
+      <div class="landscape"></div>
+      <div id="sparks"></div>
+      <div class="frame"><i></i><i></i><i></i><i></i></div>
+      <section class="welcome">
+        <img src="assets/crest.png" alt="Armoiries d’Ubersreik" class="crest" />
+        <h1>Ubersreik</h1>
+        <div class="era"><b></b>Reikland <em>◆</em> 2512 CI<b></b></div>
+        <nav>
+          <button class="main" id="start">
+            <svg><use href="#compass" /></svg><span>Entrer dans la cité</span>
+          </button>
+          <button data-action="view">
+            <svg><use href="#compass" /></svg>Vue générale
+          </button>
+          <button data-action="map">
+            <svg><use href="#map" /></svg>Carte de la ville
+          </button>
+          <button data-action="book">
+            <svg><use href="#book" /></svg>Carnet de voyage
+          </button>
+          <a class="guideLink" href="guide.pdf" target="_blank" rel="noopener"
+            >Guide des visiteurs <small>PDF</small></a
+          >
+        </nav>
+      </section>
+    </main>
+    <div id="hud" hidden>
+      <div id="area"></div>
+      <div id="direction"></div>
+      <div id="clock"></div>
+      <div class="icons">
+        <button
+          data-action="view"
+          aria-label="Vue générale"
+          title="Vue générale (V)"
+        >
+          <svg><use href="#compass" /></svg>
+        </button>
+        <button
+          data-action="map"
+          title="Carte de la ville (M)"
+          aria-label="Carte de la ville"
+        >
+          <svg><use href="#map" /></svg></button
+        ><button
+          data-action="book"
+          title="Carnet de voyage (J)"
+          aria-label="Carnet de voyage"
+        >
+          <svg><use href="#book" /></svg></button
+        ><button data-action="home" aria-label="Menu" title="Menu">
+          <svg><use href="#menu" /></svg>
+        </button>
+      </div>
+      <aside id="drawing" hidden>
+        <button
+          id="showDrawing"
+          aria-expanded="false"
+          aria-controls="originalArt"
+        >
+          Illustration du livre <kbd>I</kbd>
+        </button>
+        <figure id="originalArt" hidden>
+          <img
+            id="frontView"
+            alt="L’immeuble et les passants dans la rue de Spittlefeld"
+            src="assets/spittlefeld.png"
+          />
+          <img
+            id="elevation"
+            hidden
+            alt="Coupe de l’immeuble et escalier central"
+            src="assets/coupe.png"
+          />
+          <figcaption>
+            Aventures à Ubersreik · PDF p. <span id="folio">82</span>
+          </figcaption>
+          <button id="flipDrawing">Voir la coupe</button>
+        </figure>
+      </aside>
+      <div id="survey" hidden>
+        <div id="surveyLayer">
+          <img
+            id="surveyImage"
+            src="assets/carte.webp"
+            alt="Plan d’Ubersreik, Aides de Jeu, page 1"
+          />
+        </div>
+        <span id="separator"></span>
+        <label id="curtain"
+          ><span>Plan original</span
+          ><input
+            aria-label="Part du plan original"
+            id="compare"
+            type="range"
+            min="0"
+            max="100"
+            value="50"
+          /><span>Vue 3D</span></label
+        >
+      </div>
+      <div id="aerialPanel" hidden>
+        <span class="airTitle">Ubersreik</span>
+        <div id="tours" class="airButtons" hidden>
+          <button data-vue="enceintes">Vue du nord</button>
+          <button data-vue="rempart">Depuis les toits</button>
+          <button data-vue="bastion">Le Bastion</button>
+          <button data-vue="corne">La corne</button>
+          <button data-vue="ulric">Ulric</button>
+          <button data-vue="caserne">Les Cerfs</button>
+          <button data-vue="shallya">Shallya</button>
+          <button data-vue="porteouest">Porte ouest</button>
+          <button data-vue="porteest">Porte est</button>
+          <button data-vue="colline">La Colline</button>
+        </div>
+        <div class="airButtons">
+          <button data-vue="cite">La cité</button
+          ><button data-vue="pont">Le pont</button
+          ><button data-vue="toits">Les toits</button
+          ><button data-vue="faitages">Faîtages</button
+          ><button data-vue="magasins">Les magasins</button
+          ><button data-vue="girouette">La comète</button
+          ><button data-vue="cheminees">Cheminées</button
+          ><button data-vue="statue">La statue</button
+          ><button data-vue="roc">Roche Noire</button
+          ><button data-vue="enceintes">Enceintes</button
+          ><button data-vue="releve">Comparer au plan</button>
+          <button id="openGuideArt" aria-haspopup="dialog">Illustration · I</button>
+          <button data-vue="out" aria-label="Éloigner">−</button
+          ><button data-vue="in" aria-label="Rapprocher">+</button>
+          <button data-vue="walk">À pied</button>
+        </div>
+        <span class="airHelp"
+          >Glissez pour tourner　·　Molette pour zoomer　·　V pour revenir à
+          pied</span
+        >
+      </div>
+      <div id="reticle"></div>
+      <div id="keys"></div>
+      <button id="interact" hidden></button>
+      <section id="words" hidden aria-live="polite">
+        <div id="who"></div>
+        <div id="speech"></div>
+        <div id="replies"></div>
+      </section>
+      <div id="toast" hidden></div>
+      <div id="stick"><i></i></div>
+    </div>
+    <div class="tools">
+      <button id="sound" title="Activer le son" aria-label="Activer le son">
+        <svg><use href="#mute" /></svg></button
+      ><button
+        data-action="gear"
+        title="Réglages et commandes"
+        aria-label="Réglages et commandes"
+      >
+        <svg><use href="#gear" /></svg></button
+      ><button id="fullscreen" title="Plein écran" aria-label="Plein écran">
+        <svg><use href="#full" /></svg>
+      </button>
+    </div>
+    <dialog id="panel">
+      <div class="heading">
+        <h2></h2>
+        <button aria-label="Fermer" id="close">
+          <svg><use href="#cross" /></svg>
+        </button>
+      </div>
+      <div id="content"></div>
+    </dialog>
+    <dialog id="guideArt" aria-labelledby="artTitle">
+      <header>
+        <span id="artTitle">Guide d’Ubersreik · Ouverture, pages PDF 3 et 4</span>
+        <button id="artClose">Retour au jeu · I</button>
+      </header>
+      <div id="artWindow">
+        <img id="artPage" draggable="false" alt="La Teufel, le pont de Grodni, les remparts et Roche Noire sur la double page d’ouverture du Guide d’Ubersreik." />
+      </div>
+      <footer>
+        <select id="artScene" aria-label="Détail de l’illustration"></select>
+        <button id="artLess" aria-label="Dézoomer">−</button>
+        <button id="artMore" aria-label="Zoomer">+</button>
+        <small>Glissez pour parcourir la peinture</small>
+      </footer>
+    </dialog>
+    <div id="loading" hidden>
+      <img src="assets/crest.png" alt="" />
+      <div>Ubersreik</div>
+      <progress></progress>
+    </div>
+    <script type="module" src="promenade-U6FYX3HK.js"></script>
+  </body>
+</html>
