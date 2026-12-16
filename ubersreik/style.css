@@ -104,7 +104,7 @@ canvas,
       transparent 84%,
       #19120f1a
     ),
-    url(assets/ubersreik.png) 55% 52% / cover;
+    var(--paysage, url(assets/ubersreik.png)) 55% 52% / cover;
   z-index: -3;
 }
 #title:before {
@@ -1398,3 +1398,41 @@ dialog.wide:has(.press) {
   }
   .side .info > .secondary { margin-top: 5px; }
 }
+
+@media (pointer:coarse), (max-width: 860px) {
+  .landscape { --paysage: url(assets/vue-ubersreik.webp) }
+}
+#vuesMobile {
+  position: fixed; inset: 0; margin: 0; border: 0; box-shadow: none;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  width: 100%; max-width: none; height: 100%; height: 100dvh; max-height: none;
+  overflow: hidden; background: #141412; color: var(--ivory);
+}
+#vuesMobile::backdrop { background: #141412; backdrop-filter: none }
+#vuesMobile[open] { display: grid; grid-template-rows: auto minmax(0,1fr) auto auto }
+#vuesMobile button { min-width: 44px; min-height: 44px; color: var(--gold); padding: 0 7px }
+#vuesMobile button:disabled { opacity: .4 }
+.vm-top, .vm-nav, .vm-links { display: flex; align-items: center; justify-content: space-between; gap: 5px; padding: 7px 12px }
+.vm-top > div { flex: 1; min-width: 0 }
+.vm-top small { display: block; color: var(--gold); font: 12px Cinzel; letter-spacing: 1.1px }
+.vm-top select { padding: 0; height: 40px; width: 100%; background: transparent; border: 0; font: 22px EB }
+.vm-top option { background: #141412 }
+.vm-close, .vm-nav button { font: 32px Georgia }
+.vm-frame { overflow: hidden; position: relative; display: grid; place-items: center; background: #090a0a; touch-action: none; user-select: none }
+.vm-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; pointer-events: none }
+.vm-nav { border-block: 1px solid var(--line); padding-block: 3px }
+.vm-nav button:nth-child(3) { font: 17px EB; width: 60px }
+.vm-links { font: 17px EB; justify-content: space-evenly }
+.vm-play { border: 1px solid var(--line); background: #30251b }
+@media (orientation:landscape) and (max-height: 575px) {
+  #vuesMobile[open] { grid-template: auto minmax(0,1fr) auto / minmax(0,1fr) min(33vw,250px) }
+  .vm-frame { grid-row: 1 / 4; grid-column: 1 }
+  .vm-nav, .vm-top, .vm-links { grid-column: 2; padding: 3px; gap: 0 }
+  .vm-top select { font-size: 17px }
+  .vm-top small { font-size: 10px; letter-spacing: 0 }
+  .vm-links { flex-direction: column }
+  .vm-nav { align-self: center; flex-wrap: wrap; justify-content: space-evenly }
+  #vuesMobile .vm-nav button { min-width: 19%; width: 19%; font-size: 24px; padding: 0 }
+  #vuesMobile .vm-nav button:nth-child(3) { font-size: 14px; white-space: nowrap; width: 24% }
+}
+.vm-top select:focus-visible { outline-offset: -2px }
