@@ -72,7 +72,7 @@
 - [67 - 67) Retour à Altdorf](<Résumés/67 - 67) Retour à Altdorf.md>)
 - [68 - 68) Diesdorf](<Résumés/68 - 68) Diesdorf.md>)
 
-## PJ (63)
+## PJ (65)
 
 - [Albert Reichau](<PJ/Albert Reichau.md>)
 - [Albert, joueur d'épée](<PJ/Albert, joueur d'épée.md>)
@@ -92,6 +92,7 @@
 - [Elvira, grande prêtresse de Rhya (2)](<PJ/Elvira, grande prêtresse de Rhya (2).md>)
 - [Elvira, grande prêtresse de Rhya](<PJ/Elvira, grande prêtresse de Rhya.md>)
 - [Elvira, initiée de Rhya](<PJ/Elvira, initiée de Rhya.md>)
+- [Elvira, officière impériale](<PJ/Elvira, officière impériale.md>)
 - [Elvira, prêtresse de Rhya](<PJ/Elvira, prêtresse de Rhya.md>)
 - [Elvira, saltimbanque](<PJ/Elvira, saltimbanque.md>)
 - [Elvira](<PJ/Elvira.md>)
@@ -135,6 +136,7 @@
 - [Sigrun Guttrik](<PJ/Sigrun Guttrik.md>)
 - [Yuridika Roderrick](<PJ/Yuridika Roderrick.md>)
 - [Yuridika, alchimiste](<PJ/Yuridika, alchimiste.md>)
+- [Yuridika, maître-sorcière de Chamon `](<PJ/Yuridika, maître-sorcière de Chamon `.md>)
 - [Yuridika, maître-sorcière de Chamon](<PJ/Yuridika, maître-sorcière de Chamon.md>)
 - [Yuridika, sorcière de Chamon](<PJ/Yuridika, sorcière de Chamon.md>)
 
